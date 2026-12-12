@@ -1,5 +1,9 @@
 # compound-text
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1485645003.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872180826&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 Bounded X11 COMPOUND_TEXT to UTF-8 conversion in freestanding x86-64 assembly.
 
 ct_utf8 converts X11 COMPOUND_TEXT to UTF-8 in a caller-owned nonoverlapping buffer. Input is limited to 256 KiB and output capacity to 1 MiB. No NUL is appended. Malformed or unmappable input returns -84; unsupported mandatory extensions -95; insufficient space -28; configured bounds -7; invalid ranges -22. A failed conversion does not modify the output. The included mapping generator and oracle tests are development tools only.
